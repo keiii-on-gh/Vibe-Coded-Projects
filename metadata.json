@@ -1,0 +1,5 @@
+{
+  "name": "UA-TLMC OJT Skill Assessment",
+  "description": "A hybrid alignment assessment system for CCIS students (BSIT, BSIS, BSCS) to determine OJT deployment designations based on Communication, Printing, MS Office, and Networking skills.",
+  "requestFramePermissions": []
+}
